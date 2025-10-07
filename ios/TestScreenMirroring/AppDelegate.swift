@@ -4,6 +4,10 @@ import React_RCTAppDelegate
 import ReactAppDependencyProvider
 import Expo
 import OrganicExternalScreen
+import intercom_react_native
+
+let IntercomAppKey = "<REDACTED>"
+let IntercomAppId = "<REDACTED>"
 
 class AppSceneDelegate : UIResponder, UIWindowSceneDelegate {
   var window: UIWindow?
@@ -25,6 +29,11 @@ class AppSceneDelegate : UIResponder, UIWindowSceneDelegate {
       withModuleName: "TestScreenMirroring",
       in: window,
       launchOptions: nil
+    )
+    
+    IntercomModule.initialize(
+      IntercomAppKey,
+      withAppId: IntercomAppId
     )
     
     self.window = window

@@ -49,5 +49,18 @@
 	</array>
 	<key>UIViewControllerBasedStatusBarAppearance</key>
 	<false/>
+	<key>IntercomAutoIntegratePushNotifications</key>
+	<string>NO</string>
+	<key>IntercomRegion</key>
+	<string>EU</string>
+	<key>NSCameraUsageDescription</key>
+	<string>This will allow you to take your photo for the avatar.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Your microphone can be used to send voice messages to Intercom.</string>
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<true/>
+	</dict>
 </dict>
 </plist>

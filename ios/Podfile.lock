@@ -78,6 +78,36 @@ PODS:
   - hermes-engine (0.81.4):
     - hermes-engine/Pre-built (= 0.81.4)
   - hermes-engine/Pre-built (0.81.4)
+  - Intercom (19.2.1)
+  - intercom-react-native (9.1.2):
+    - boost
+    - DoubleConversion
+    - fast_float
+    - fmt
+    - glog
+    - hermes-engine
+    - Intercom (~> 19.2.1)
+    - RCT-Folly
+    - RCT-Folly/Fabric
+    - RCTRequired
+    - RCTTypeSafety
+    - React-Core
+    - React-debug
+    - React-Fabric
+    - React-featureflags
+    - React-graphics
+    - React-ImageManager
+    - React-jsi
+    - React-NativeModulesApple
+    - React-RCTFabric
+    - React-renderercss
+    - React-rendererdebug
+    - React-utils
+    - ReactCodegen
+    - ReactCommon/turbomodule/bridging
+    - ReactCommon/turbomodule/core
+    - SocketRocket
+    - Yoga
   - OrganicExternalScreen (1.0.0):
     - ExpoModulesCore
   - RCT-Folly (2024.11.18.00):
@@ -2345,6 +2375,7 @@ DEPENDENCIES:
   - fmt (from `../node_modules/react-native/third-party-podspecs/fmt.podspec`)
   - glog (from `../node_modules/react-native/third-party-podspecs/glog.podspec`)
   - hermes-engine (from `../node_modules/react-native/sdks/hermes-engine/hermes-engine.podspec`)
+  - "intercom-react-native (from `../node_modules/@intercom/intercom-react-native`)"
   - OrganicExternalScreen (from `../modules/organic-external-screen/ios`)
   - RCT-Folly (from `../node_modules/react-native/third-party-podspecs/RCT-Folly.podspec`)
   - RCTDeprecation (from `../node_modules/react-native/ReactApple/Libraries/RCTFoundation/RCTDeprecation`)
@@ -2416,6 +2447,7 @@ DEPENDENCIES:
 
 SPEC REPOS:
   trunk:
+    - Intercom
     - SocketRocket
 
 EXTERNAL SOURCES:
@@ -2448,6 +2480,8 @@ EXTERNAL SOURCES:
   hermes-engine:
     :podspec: "../node_modules/react-native/sdks/hermes-engine/hermes-engine.podspec"
     :tag: hermes-2025-07-07-RNv0.81.0-e0fc67142ec0763c6b6153ca2bf96df815539782
+  intercom-react-native:
+    :path: "../node_modules/@intercom/intercom-react-native"
   OrganicExternalScreen:
     :path: "../modules/organic-external-screen/ios"
   RCT-Folly:
@@ -2596,6 +2630,8 @@ SPEC CHECKSUMS:
   fmt: a40bb5bd0294ea969aaaba240a927bd33d878cdd
   glog: 5683914934d5b6e4240e497e0f4a3b42d1854183
   hermes-engine: 35c763d57c9832d0eef764316ca1c4d043581394
+  Intercom: 6922723f79e2a2fb2e48b35837b56785214cf526
+  intercom-react-native: ebd9bf13d6a0a89c1456a7f888267a6c57bda288
   OrganicExternalScreen: 9586b9bf3076c2a166c714a48515c0a815c48ee4
   RCT-Folly: 846fda9475e61ec7bcbf8a3fe81edfcaeb090669
   RCTDeprecation: c0ed3249a97243002615517dff789bf4666cf585
