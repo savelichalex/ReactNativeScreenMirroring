@@ -65,7 +65,7 @@ public class OrganicExternalScreenModule: Module, OrganicExternalScreenSceneUpda
       return;
     }
     
-    sceneDelegate.showIfPossible()
+    sceneDelegate.showIfPossible("ExternalScreen")
   }
   
   func hideIfPossible(id: String) {

@@ -8,7 +8,7 @@
 import { StatusBar, StyleSheet, useColorScheme } from 'react-native';
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import Constants from 'expo-constants';
-import { ExternalScreen } from './src/ExternalScreen';
+import { Main } from './src/Main';
 
 function App() {
   const isDarkMode = useColorScheme() === 'dark';
@@ -29,7 +29,7 @@ function AppContent() {
       style={styles.container}
       edges={['top', 'left', 'right', 'bottom']}
     >
-      <ExternalScreen />
+      <Main />
     </SafeAreaView>
   );
 }

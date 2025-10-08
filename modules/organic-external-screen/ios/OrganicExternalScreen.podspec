@@ -9,6 +9,7 @@ Pod::Spec.new do |s|
   s.source         = { git: '' }
   s.static_framework = true
 
+  s.dependency 'Expo'
   s.dependency 'ExpoModulesCore'
 
   # Swift/Objective-C compatibility
